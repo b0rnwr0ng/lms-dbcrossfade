@@ -1,0 +1,36 @@
+[% PROCESS settings/header.html %]
+
+[% WRAPPER setting title="PLUGIN_DBCROSSFADE_ENABLED" desc="PLUGIN_DBCROSSFADE_ENABLED_DESC" %]
+    <input type="checkbox" name="pref_enabled" id="pref_enabled" value="1" [% IF prefs.pref_enabled %]checked[% END %] />
+[% END %]
+
+[% WRAPPER setting title="PLUGIN_DBCROSSFADE_THRESHOLD_DB" desc="PLUGIN_DBCROSSFADE_THRESHOLD_DB_DESC" %]
+    <input type="text" class="stdedit" name="pref_threshold_db" id="pref_threshold_db" value="[% prefs.pref_threshold_db %]" size="6" />
+[% END %]
+
+[% WRAPPER setting title="PLUGIN_DBCROSSFADE_MIN_FADE" desc="PLUGIN_DBCROSSFADE_MIN_FADE_DESC" %]
+    <input type="text" class="stdedit" name="pref_min_fade" id="pref_min_fade" value="[% prefs.pref_min_fade %]" size="6" />
+[% END %]
+
+[% WRAPPER setting title="PLUGIN_DBCROSSFADE_MAX_FADE" desc="PLUGIN_DBCROSSFADE_MAX_FADE_DESC" %]
+    <input type="text" class="stdedit" name="pref_max_fade" id="pref_max_fade" value="[% prefs.pref_max_fade %]" size="6" />
+[% END %]
+
+[% WRAPPER setting title="PLUGIN_DBCROSSFADE_SCAN_WINDOW" desc="PLUGIN_DBCROSSFADE_SCAN_WINDOW_DESC" %]
+    <input type="text" class="stdedit" name="pref_scan_window" id="pref_scan_window" value="[% prefs.pref_scan_window %]" size="6" />
+[% END %]
+
+[% WRAPPER setting title="PLUGIN_DBCROSSFADE_MIN_SILENCE_DUR" desc="PLUGIN_DBCROSSFADE_MIN_SILENCE_DUR_DESC" %]
+    <input type="text" class="stdedit" name="pref_min_silence_dur" id="pref_min_silence_dur" value="[% prefs.pref_min_silence_dur %]" size="6" />
+[% END %]
+
+[% WRAPPER setting title="PLUGIN_DBCROSSFADE_SKIP_SAME_ALBUM" desc="PLUGIN_DBCROSSFADE_SKIP_SAME_ALBUM_DESC" %]
+    <input type="checkbox" name="pref_skip_same_album" id="pref_skip_same_album" value="1" [% IF prefs.pref_skip_same_album %]checked[% END %] />
+[% END %]
+
+[% WRAPPER setting title="PLUGIN_DBCROSSFADE_FFMPEG_PATH" desc="PLUGIN_DBCROSSFADE_FFMPEG_PATH_DESC" %]
+    <input type="text" class="stdedit" name="pref_ffmpeg_path" id="pref_ffmpeg_path" value="[% prefs.pref_ffmpeg_path %]" size="40" />
+[% END %]
+
+[% PROCESS settings/footer.html %]
+

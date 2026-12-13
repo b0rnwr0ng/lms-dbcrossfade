@@ -1,0 +1,54 @@
+PLUGIN_DBCROSSFADE
+	EN	dB Crossfade
+
+PLUGIN_DBCROSSFADE_DESC
+	EN	Dynamically sets player crossfade duration based on the outgoing track's dB level using ffmpeg look-ahead analysis. Inspired by Winamp's dB Smart crossfade plugin; developed with assistance from Gemini.
+
+PLUGIN_DBCROSSFADE_ENABLED
+	EN	Enable dB Crossfade
+
+PLUGIN_DBCROSSFADE_ENABLED_DESC
+	EN	Automatically analyze local tracks on playback start and adjust crossfade duration per track.
+
+PLUGIN_DBCROSSFADE_THRESHOLD_DB
+	EN	Trigger Threshold (dB)
+
+PLUGIN_DBCROSSFADE_THRESHOLD_DB_DESC
+	EN	Audio level below which the next track begins mixing in (default: -18 dB).
+
+PLUGIN_DBCROSSFADE_MIN_FADE
+	EN	Minimum Crossfade (seconds)
+
+PLUGIN_DBCROSSFADE_MIN_FADE_DESC
+	EN	Minimum crossfade duration in seconds. Set to 0 to disable crossfading on cold endings.
+
+PLUGIN_DBCROSSFADE_MAX_FADE
+	EN	Maximum Crossfade (seconds)
+
+PLUGIN_DBCROSSFADE_MAX_FADE_DESC
+	EN	Maximum crossfade duration in seconds (default: 10).
+
+PLUGIN_DBCROSSFADE_SCAN_WINDOW
+	EN	Tail Scan Window (seconds)
+
+PLUGIN_DBCROSSFADE_SCAN_WINDOW_DESC
+	EN	Number of seconds at the end of each track to analyze with ffmpeg (default: 20).
+
+PLUGIN_DBCROSSFADE_MIN_SILENCE_DUR
+	EN	Minimum Quiet Duration (seconds)
+
+PLUGIN_DBCROSSFADE_MIN_SILENCE_DUR_DESC
+	EN	How long audio must stay below the dB threshold to count as the outro fade (default: 0.5).
+
+PLUGIN_DBCROSSFADE_SKIP_SAME_ALBUM
+	EN	Preserve Gapless Album Playback
+
+PLUGIN_DBCROSSFADE_SKIP_SAME_ALBUM_DESC
+	EN	Disable crossfade automatically when the next track is the consecutive track on the same album.
+
+PLUGIN_DBCROSSFADE_FFMPEG_PATH
+	EN	FFmpeg Binary Path
+
+PLUGIN_DBCROSSFADE_FFMPEG_PATH_DESC
+	EN	Path to the ffmpeg executable (default: ffmpeg). Use a full path if ffmpeg is not in the LMS service PATH.
+

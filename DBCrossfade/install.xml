@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<extension>
+    <name>PLUGIN_DBCROSSFADE</name>
+    <module>Plugins::DBCrossfade::Plugin</module>
+    <version>1.0.0</version>
+    <description>PLUGIN_DBCROSSFADE_DESC</description>
+    <creator>kb @ b0rnwr0ng</creator>
+    <homepageURL>https://github.com/b0rnwr0ng/lms-dbcrossfade</homepageURL>
+    <defaultState>enabled</defaultState>
+    <optionsURL>plugins/DBCrossfade/settings/basic.html</optionsURL>
+    <targetApplication>
+        <id>SlimServer</id>
+        <minVersion>8.0</minVersion>
+        <maxVersion>*</maxVersion>
+    </targetApplication>
+</extension>
+

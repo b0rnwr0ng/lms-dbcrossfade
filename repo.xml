@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<extensions>
+    <details>
+        <title lang="EN">dB Crossfade Repository</title>
+    </details>
+    <plugins>
+        <plugin name="DBCrossfade" version="1.0.0" minTarget="8.0" maxTarget="*">
+            <title lang="EN">dB Crossfade</title>
+            <desc lang="EN">Dynamically sets player crossfade duration based on the outgoing track's dB level using ffmpeg look-ahead analysis. Inspired by Winamp's dB Smart crossfade plugin; developed with assistance from Gemini.</desc>
+            <url>https://github.com/b0rnwr0ng/lms-dbcrossfade/releases/download/v1.0.0/DBCrossfade-1.0.0.zip</url>
+            <sha>2a9d965f66c3c01c59c0480008db9519427419c9</sha>
+            <creator>kb @ b0rnwr0ng</creator>
+            <link>https://github.com/b0rnwr0ng/lms-dbcrossfade</link>
+        </plugin>
+    </plugins>
+</extensions>
